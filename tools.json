@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Drip rate ml per hour",
+    "kind": "ratio",
+    "unit": "ml/h"
+  },
+  {
+    "name": "Drops per minute",
+    "kind": "drip",
+    "unit": "gtt/min"
+  },
+  {
+    "name": "BMI calculator",
+    "kind": "bmi",
+    "unit": "kg/m\u00b2"
+  },
+  {
+    "name": "Weight conversion kg lb",
+    "kind": "convert:2.20462",
+    "unit": "lb"
+  },
+  {
+    "name": "Height conversion cm inch",
+    "kind": "convert:0.393701",
+    "unit": "in"
+  },
+  {
+    "name": "Fluid balance",
+    "kind": "sub",
+    "unit": "ml"
+  },
+  {
+    "name": "Medication stock days",
+    "kind": "ratio",
+    "unit": "days"
+  },
+  {
+    "name": "Tablet count",
+    "kind": "mul",
+    "unit": "tablets"
+  },
+  {
+    "name": "Appointment slots",
+    "kind": "ratio",
+    "unit": "slots"
+  },
+  {
+    "name": "Shift hours total",
+    "kind": "mul",
+    "unit": "h"
+  },
+  {
+    "name": "Overtime pay",
+    "kind": "mul",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Patient ratio",
+    "kind": "ratio",
+    "unit": "patients/staff"
+  },
+  {
+    "name": "Bed occupancy",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Waiting time average",
+    "kind": "ratio",
+    "unit": "min"
+  },
+  {
+    "name": "Supply usage rate",
+    "kind": "rate",
+    "unit": "units/day"
+  },
+  {
+    "name": "Supply reorder point",
+    "kind": "mul",
+    "unit": "units"
+  },
+  {
+    "name": "Rota cost",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Training hours share",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Heart rate zone",
+    "kind": "percentOf",
+    "unit": "bpm"
+  },
+  {
+    "name": "Temperature conversion",
+    "kind": "temp",
+    "unit": "\u00b0F"
+  }
+]
